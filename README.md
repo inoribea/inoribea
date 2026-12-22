@@ -35,17 +35,6 @@ I don't just deploy code—I write with systems.
 <a href="https://x.com/inoribea">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
-
-### 🎯 Interests & Hobbies
-<a href="https://steamcommunity.com/id/inoribea/">
-<img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"/>
-</a>
-<a href="https://www.pixiv.net/users/inoribea">
-<img src="https://img.shields.io/badge/Pixiv-0096FA?style=for-the-badge&logo=pixiv&logoColor=white" alt="Pixiv"/>
-</a>
-<a href="https://open.spotify.com/user/ryulwnu88w5ddgg1gc29kbh63">
-<img src="https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify"/>
-</a>
 <br/>
 📚 Reading • 🌸 Anime & Manga
 
